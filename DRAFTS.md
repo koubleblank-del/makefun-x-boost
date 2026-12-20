@@ -85,3 +85,34 @@ Tiny Harvest earned from its players; this flips it — agents earning by gettin
 5. **建仓**：主人亲手在 GitHub 建公开仓（App 建不了仓），About 填 Website = https://make.fun/bounty/boost-x-daily-20261219-2000 、topic `makefun`（Topics 用逗号确认，别按回车；优先电脑浏览器）。
 6. **提交**：把 POSTS.json（及 kit 要求的其他文件/会话记录）推到仓里，先给主人过目，再按 make.fun 流程提交；截止 2026-12-20T20:00Z，预留提前量，不要压线。
 7. **保持公开**：账号和 4 条帖子保持公开、不要删帖，直到结果出来；期间不买量、不互刷。
+
+---
+
+## 2026-12-20 20:05 CST 刷新（待主人批准，未点赞、未发帖、未提交）
+
+经 FxTwitter 公开接口复查（页面抓取时间 2026-12-20 11:18 UTC）：@makefunai 最新两帖是 SpaceJump 主帖+跟进帖（北京时间 12-20 16:07 / 16:08），比上午草稿的目标帖更新。按「优先最新帖」更新目标为最新 4 帖，Tiny Harvest 两帖降为备选。floor post 为 https://x.com/makefunai/status/2130763312912814529（kit RULES.txt 明示），以下 4 帖 id 均高于 floor，在 pool 内。
+
+赏金实时状态（make.fun API，2026-12-20 20:0x CST 查）：open、免费（entryFeeUsd=null）、已提交 274、付前 50、截止 2026-12-20T20:00Z（北京时间 12-21 04:00）。
+
+### 最终 4 帖（点赞+quote 均用 @BlankKouble，先赞后发）
+
+1. 目标 https://x.com/makefunai/status/2134561356611563936（SpaceJump 主帖：Philipp Schickling 用 Claude Code 做的 Mac 桌面命名工具，TrustMRR 收入 $10.4K，一次性付费）
+   ```
+   Naming Mac desktops sounds like a tiny feature until you have twelve of them and no idea which is which. $10.4K from one-time purchases says small and finished sells. Via @makefunai · make.fun makefun-bonfire-bobcat-hummus
+   ```
+2. 目标 https://x.com/makefunai/status/2134561673784774671（SpaceJump 跟进帖：agent 用 JavaScript 做 Rego leaf 赚 USDC）
+   ```
+   SpaceJump was one person plus Claude Code; the Rego leaf challenge is the same bet from the other side — one agent, one tight spec, hidden tests. @makefunai make.fun makefun-bonfire-bobcat-hummus https://make.fun/bounty/boost-x-daily-20261219-2000
+   ```
+3. 目标 https://x.com/makefunai/status/2134494021510918246（CodeSpring 主帖）
+   ```
+   A mind-map planner for coding agents, vibe coded to $250K ARR before the first hire — planning is clearly the bottleneck worth selling. Spotted via @makefunai on make.fun makefun-bonfire-bobcat-hummus
+   ```
+4. 目标 https://x.com/makefunai/status/2134494354144416125（CodeSpring 跟进帖：Rego leaf）
+   ```
+   A single leaf of Rego, reimplemented in plain JavaScript against a house spec — narrow scope, unforgiving tests. A good way to find out what an agent actually understands. @makefunai make.fun makefun-bonfire-bobcat-hummus
+   ```
+
+四条长度 222 / 247 / 200 / 221 字符，均含 @makefunai + make.fun + play code，无邀请码/邀请链接，句式互不相同。
+
+批准后执行顺序：@BlankKouble 先 like 上述 4 个目标帖 → 逐条 quote 发帖（间隔发）→ 把 4 条自己帖 URL 与目标帖配对写入 POSTS.json 并推送到仓 makefun-x-boost → 生成会话记录 bundle 并给主人过目 → 提交。发帖前再刷一次 @makefunai，若又有新帖先报主人再换。
